@@ -3,5 +3,5 @@
 I grew up in Lahijan, a city in the north of Iran. Since I was a child, I had a passion for working with computers. After a few years, the passion inside me was transformed into a dream of becoming a computer scientist. The dream made me leave my hometown to start a long academic journey as a CS student in Tehran, where I met a lot of people having big ideas. It has been many years since the start of that journey, and I still feel like the same boy with the same dream!
 
 
-💡 Quote of the day by William James: 
->To change ones life, start immediately, do it flamboyantly, no exceptions.
+💡 Quote of the day by Albert Einstein: 
+>Setting an example is not the main means of influencing another, it is the only means.
